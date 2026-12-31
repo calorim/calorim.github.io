@@ -1,4 +1,4 @@
-import{a as e,i as t,r as n,t as r}from"./card-vXGfaPbS.js";import{t as i,xt as a}from"./index-D-Ns6pDb.js";var o=`# Methodology and limitations
+import{a as e,i as t,r as n,t as r}from"./card-C3s0uEV0.js";import{t as i,xt as a}from"./index-DaJhcBCN.js";var o=`# Methodology and limitations
 
 This calculator is an independent, transparent estimate. It is not PHPP, an ISO 52016 implementation, an EnergyPlus model, or a compliance calculation.
 
